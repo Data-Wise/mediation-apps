@@ -100,6 +100,11 @@
     border-radius: 8px;
   }
   .mc-launch:hover { background: #493a70; }
+  .mc-launch-top { margin: 8px 0 20px 0; }
+  .mc-launch-top .mc-launch { font-size: 1.15rem; padding: 16px 44px; }
+  .mc-launch-note { margin: 10px 0 0 0; font-size: 0.82rem; color: #616e69; }
+  .mc-badge { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 0.72rem; background: #efe9da; color: #616e69; border-radius: 999px; padding: 2px 8px; margin-left: 6px; }
+  details.mc-card .mc-shot { border: 0; padding: 0; margin: 12px 0 0 0; }
 </style>
 </head>
 <body>
@@ -114,13 +119,18 @@
       <p>Monte Carlo and Asymptotic-Delta confidence intervals for an arbitrary user-defined function of coefficient estimates.</p>
     </div>
 
-    <div class="mc-card">
-      <div class="mc-card-head">Formula</div>
-      <p>Computes Monte Carlo and Asymptotic-Delta confidence intervals for a nonlinear function of coefficient estimates — e.g. sequential indirect effects or contrasts of indirect effects in mediation models. Inputs: coefficient estimates \(b_1, b_2, \ldots\), their variance-covariance matrix, a formula referencing the coefficients (allowed operators: <code>+ - * / ^</code> and <code>log()</code>), and a significance level \(\alpha\).</p>
+    <div class="mc-launch-wrap mc-launch-top">
+      <a class="mc-launch" href="https://019fcd7b-2a7f-1271-d824-a50351631386.share.connect.posit.cloud/">Launch Monte Carlo &rarr;</a>
+      <p class="mc-launch-note">Opens the live app. Everything below is a description, not the app.</p>
     </div>
 
+    <details class="mc-card">
+      <summary>Formula</summary>
+      <p>Computes Monte Carlo and Asymptotic-Delta confidence intervals for a nonlinear function of coefficient estimates — e.g. sequential indirect effects or contrasts of indirect effects in mediation models. Inputs: coefficient estimates \(b_1, b_2, \ldots\), their variance-covariance matrix, a formula referencing the coefficients (allowed operators: <code>+ - * / ^</code> and <code>log()</code>), and a significance level \(\alpha\).</p>
+    </details>
+
     <div class="mc-card">
-      <div class="mc-card-head">Worked example</div>
+      <div class="mc-card-head">Example of what the app returns <span class="mc-badge">illustration, not live</span></div>
       <div class="mc-example">
         <div>Coefficients: 1, 0.7, 0.6, 0.45</div>
         <div>Formula: b1*b2*b3*b4, &alpha; = 0.05</div>
@@ -128,18 +138,17 @@
       </div>
     </div>
 
-    <div class="mc-shot">
+    <details class="mc-card">
+      <summary>Preview: screenshot of the app</summary>
+      <div class="mc-shot">
       <img src="img/screenshot.png" alt="Monte Carlo app screenshot: coefficient and variance-covariance matrix inputs, formula field, the resulting Monte Carlo / Asymptotic-Delta confidence intervals, and the density plot with both CI bars.">
-    </div>
+      </div>
+    </details>
 
     <details class="mc-card">
       <summary>Citation</summary>
       <p class="pending">Citation forthcoming.</p>
     </details>
-
-    <div class="mc-launch-wrap">
-      <a class="mc-launch" href="https://019fcd7b-2a7f-1271-d824-a50351631386.share.connect.posit.cloud/">Launch Monte Carlo &rarr;</a>
-    </div>
   </div>
 </body>
 </html>
