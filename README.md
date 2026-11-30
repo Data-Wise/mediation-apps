@@ -15,11 +15,13 @@ auto-redirect.
 [![Launch MEDCI](https://img.shields.io/badge/%E2%96%B6-Launch%20MEDCI-2e6f63)](https://data-wise.github.io/mediation-apps/medci/)
 [![Launch Monte Carlo](https://img.shields.io/badge/%E2%96%B6-Launch%20Monte%20Carlo-2e6f63)](https://data-wise.github.io/mediation-apps/medmc/)
 
-Fallback / reference: [connect.posit.cloud/data-wise](https://connect.posit.cloud/data-wise)
-lists both apps directly on Connect Cloud's own account page (this is what
-[Gate 0](SPEC-shiny-apps-landing-page-2026-08-04.md) confirmed already
-solves the core "long URL" problem for free — the GitHub Pages page above
-is the nicer branded version for papers/teaching).
+Direct app links (the public Connect Cloud share URLs, which open the app
+itself, not the Posit dashboard):
+[MEDCI](https://019fcd3d-73ad-0d98-38a2-2b138b42d03b.share.connect.posit.cloud/)
+and [Monte Carlo](https://019fcd7b-2a7f-1271-d824-a50351631386.share.connect.posit.cloud/).
+(This is what [Gate 0](SPEC-shiny-apps-landing-page-2026-08-04.md) confirmed
+already solves the core "long URL" problem for free — the GitHub Pages page
+above is the nicer branded version for papers/teaching.)
 
 ## Structure
 
